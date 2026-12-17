@@ -88,10 +88,12 @@ A curated list of 😎 awesome applications, softwares and tools for  macOS.
 - [SelfControl](https://selfcontrolapp.com/) - Mac app to block your own access to distracting websites etc. for a predetermined period of time. [![Open-Source Software][OSS Icon]](https://github.com/SelfControlApp/selfcontrol)
 - [SlimHUD](https://alexperathoner.github.io/SlimHUD/) - Replacement for MacOS’ HUDs. [![Open-Source Software][OSS Icon]](https://alexperathoner.github.io/SlimHUD/)
 - [Tempbox](https://tempbox.waseem.works/) - Instant disposable emails for Mac powered by _Mail.tm_. [![Open-Source Software][OSS Icon]](https://github.com/devwaseem/TempBox)
+- [Tmuxer](https://github.com/ParthJadhav/Tmuxer) - Search tmux sessions and open one in your preferred terminal with a keyboard shortcut. [![Open-Source Software][OSS Icon]](https://github.com/ParthJadhav/Tmuxer)
 - [Transnomino ](https://www.transnomino.com/) - A batch rename utility for the Mac [![Open-Source Software][OSS Icon]](https://www.transnomino.com/)
 - [TinkerTool](https://www.bresink.com/osx/TinkerTool.html) - TinkerTool is an application that gives you access to additional preference settings Apple has built into macOS.
 - [The Unarchiver](https://macpaw.com/the-unarchiver) - Unpack any archive, in no time. [![Freeware][Freeware Icon]](https://macpaw.com/the-unarchiver)
 - [Transmission](https://transmissionbt.com/) - Transmission is a fast, easy, and free BitTorrent client. [![Open-Source Software][OSS Icon]](https://github.com/transmission/transmission)
+- [Verve](https://www.parthjadhav.com/products/verve) - Find and open apps, files and folders from the keyboard. [![Open-Source Software][OSS Icon]](https://github.com/ParthJadhav/Verve) [![Freeware][Freeware Icon]](https://www.parthjadhav.com/products/verve)
 
 #### Wallpaper
 - [Every Default macOS Wallpaper](https://512pixels.net/projects/default-mac-wallpapers-in-5k/) - Every major version of macOS has come with a new default wallpaper. [![Freeware][Freeware Icon]](https://512pixels.net/projects/default-mac-wallpapers-in-5k/)
