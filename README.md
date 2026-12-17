@@ -10,6 +10,7 @@ A curated list of 😎 awesome applications, softwares and tools for  macOS.
 ![Awesome List][awesome-list Icon] means hyperlink to a corresponding **Awesome list** for the item;
 
 #### Command Line Tools
+- [Atlas Care Core](https://github.com/AI-Labz-AI/atlas-care-core) - Read-only command-line tool that explains CPU, memory pressure, swap, and storage when a Mac feels slow. [![Open-Source Software][OSS Icon]](https://github.com/AI-Labz-AI/atlas-care-core) [![Freeware][Freeware Icon]](https://github.com/AI-Labz-AI/atlas-care-core)
 - [batt](https://github.com/charlie0129/batt) - Control and limit battery charging on Apple Silicon MacBooks. [![Open-Source Software][OSS Icon]](https://github.com/charlie0129/batt) [![Homebrew][Homebrew Icon]](https://formulae.brew.sh/formula/batt)
 - [FFmpeg](https://ffmpeg.org/) - A complete, cross-platform solution to record, convert and stream audio and video. [![Freeware][Freeware Icon]](https://ffmpeg.org/) [![Homebrew][Homebrew Icon]](https://formulae.brew.sh/formula/ffmpeg)
 - [iTerm2](https://iterm2.com/) - A terminal emulator for macOS that does amazing things. [![Open-Source Software][OSS Icon]](https://github.com/gnachman/iTerm2) [![Homebrew][Homebrew Icon]](https://formulae.brew.sh/cask/iterm2)
