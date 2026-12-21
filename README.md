@@ -69,6 +69,7 @@ A curated list of 😎 awesome applications, softwares and tools for  macOS.
 - [ChatGPT on your desktop](https://openai.com/chatgpt/desktop/) - OpenAI's official ChatGPT desktop app. [![Freeware][Freeware Icon]](https://openai.com/chatgpt/desktop/)
 - [DockDoor](https://dockdoor.net/) - Effortless Alt+Tab switching and dock previews that respect your privacy. [![Open-Source Software][OSS Icon]](https://github.com/ejbills/DockDoor)
 - [Dynamic Dark Mode](https://github.com/ApolloZhu/Dynamic-Dark-Mode) - The app you are looking for to power up Dark Mode on macOS Mojave and beyond. [![Open-Source Software][OSS Icon]](https://github.com/ApolloZhu/Dynamic-Dark-Mode)
+- [Dicta](https://actnow.dev/dicta) - Bot-free, local-first macOS meeting recorder and AI notes app with on-device transcription and MCP server.
 - [Dropover](https://dropoverapp.com/) - Effortless Drag & Drop on your Mac. [![Freeware][Freeware Icon]](https://dropoverapp.com/)
 - [Hand Mirror](https://handmirror.app/) - A one-click camera check, right from the menu bar. [![Freeware][Freeware Icon] ![App Store][app-store Icon]](https://apps.apple.com/us/app/hand-mirror/id1502839586?mt=12)
 - [KeepingYouAwake](https://keepingyouawake.app/) - Prevents your Mac from going to sleep. [![Open-Source Software][OSS Icon]](https://github.com/newmarcel/KeepingYouAwake)
