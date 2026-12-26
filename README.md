@@ -56,6 +56,7 @@ A curated list of 😎 awesome applications, softwares and tools for  macOS.
 
 #### Remote Desktop
 - [AnyDesk](https://anydesk.com/en/downloads/mac-os) - The secure & intuitive remote desktop software, and take advantage of the application's innovative features. [![Freeware][Freeware Icon]](https://anydesk.com/en/downloads/mac-os)
+- [KVMate](https://kvmate.s7i.dev/) - Screen, keyboard and power control for computers with Intel AMT, even in the BIOS. [![Open-Source Software][OSS Icon]](https://github.com/s7i-labs/kvmate)
 - [RustDesk](https://rustdesk.com/) - A remote desktop software, the open source TeamViewer alternative, works out of the box, no configuration required. [![Open-Source Software][OSS Icon]](https://github.com/rustdesk/rustdesk)
 
 #### Utilities
