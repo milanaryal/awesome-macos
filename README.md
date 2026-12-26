@@ -101,6 +101,7 @@ A curated list of 😎 awesome applications, softwares and tools for  macOS.
 
 #### Others
 - [Is Apple Silicon ready?](https://isapplesiliconready.com/) - The complete guide for MacOS Apps Optimized for Apple Silicon Macs and the M1 Processor.
+- [Chroma Audio](https://github.com/haidood/homebrew-chroma-audio) - Official Homebrew Cask tap for native Universal macOS AUv2 and VST3 audio plugins (Apple Silicon and Intel) with 5 permanently free effects. [![Open-Source Software][OSS Icon]](https://github.com/haidood/homebrew-chroma-audio) [![Homebrew][Homebrew Icon]](https://github.com/haidood/homebrew-chroma-audio)
 
 #### Awesome macOS Repo on GitHub
 - [![Awesome List][awesome-list Icon] agarrharr/awesome-macos-screensavers ![GitHub Repo stars](https://img.shields.io/github/stars/agarrharr/awesome-macos-screensavers)](https://github.com/agarrharr/awesome-macos-screensavers)
