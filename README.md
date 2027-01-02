@@ -56,6 +56,7 @@ A curated list of 😎 awesome applications, softwares and tools for  macOS.
 
 #### Remote Desktop
 - [AnyDesk](https://anydesk.com/en/downloads/mac-os) - The secure & intuitive remote desktop software, and take advantage of the application's innovative features. [![Freeware][Freeware Icon]](https://anydesk.com/en/downloads/mac-os)
+- [FineDot](https://finedot.app/) - Native Apple Silicon Mac-to-Mac remote desktop with 4:2:2 10-bit text clarity, up to 120 Hz scrolling, native IME, and direct end-to-end encrypted LAN/Tailscale sessions.
 - [RustDesk](https://rustdesk.com/) - A remote desktop software, the open source TeamViewer alternative, works out of the box, no configuration required. [![Open-Source Software][OSS Icon]](https://github.com/rustdesk/rustdesk)
 
 #### Utilities
